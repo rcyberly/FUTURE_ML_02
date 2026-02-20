@@ -1,0 +1,14 @@
+# Updated to match the /data/raw/ directory structure seen in your explorer
+resume_file: "data/raw/Resume.csv"
+job_description_file: "data/raw/job_descriptions.csv"
+
+skill_list:
+  - Python
+  - Django
+  - Flask
+  - SQL
+  - Machine Learning
+
+weights:
+  skills: 0.5
+  similarity: 0.5

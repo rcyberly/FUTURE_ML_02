@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files (Best practice: don't push raw data to GitHub)
+data/raw/
+data/processed/*.csv
+
+# Large Model files
+models/*.pkl
+models/*.h5
+
+# OS specific files
+.DS_Store
+Thumbs.db

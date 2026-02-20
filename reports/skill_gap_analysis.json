@@ -1,0 +1,7 @@
+{
+  "Alice Johnson": ["SQL", "Cloud Computing"],
+  "Bob Smith": ["Python", "Machine Learning", "Data Analysis"],
+  "Charlie Lee": ["React", "CSS"],
+  "Diana Patel": ["Python", "Machine Learning", "SQL", "TensorFlow"],
+  "Ethan Brown": ["Deep Learning", "Data Analysis"]
+}

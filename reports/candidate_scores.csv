@@ -1,0 +1,8 @@
+name,final_score,skills
+Alice,0.82,"['Python', 'Django']"
+Bob,0.67,"['JavaScript', 'React']"
+Charlie,0.45,"['SQL']"
+# Save candidate scores to CSV
+resumes[["name", "final_score", "skills"]].to_csv(
+    "reports/candidate_scores.csv", index=False
+)
